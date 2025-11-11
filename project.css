@@ -1,0 +1,103 @@
+body {
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    display: flex;              /* habilita o alinhamento */
+    justify-content: center;    /* centraliza o conteúdo horizontalmente */
+    align-items: center;        /* centraliza verticalmente (opcional) */
+    min-height: 100vh;          /* ocupa a altura toda da tela */
+    background: #222222;
+    margin: 0;
+  }
+  
+  /* o “container” centralizado */
+  .container {
+    background: #f8f8f8;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left; /* 👈 alinha o conteúdo interno à esquerda */
+  }
+
+
+
+header {
+    margin-bottom: 40px; 
+    border-radius: 10px;    /* opcional, deixa com cantos arredondados */
+    text-align: center;
+  }
+
+.poster img {
+    width: 400px;
+    height: 500px;
+    border-radius: 10px;
+}
+
+
+.etiqueta img {
+    width: 400px;
+    height: 500px;
+    border-radius: 10px; 
+}
+
+section h3, p {
+    text-align: center;
+}
+
+
+.poster, .etiqueta {
+    display: flex;
+    align-items: center;    /* alinha verticalmente */
+    gap: 20px;              /* espaço entre imagem e texto */
+    margin-bottom: 40px;    /* espaço entre os projetos */
+  }
+  
+
+  
+  /* Faz o texto ocupar o resto do espaço */
+  .poster p,
+  .etiqueta p {
+    flex: 1;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    text-align: center;   /* 👈 centraliza o conteúdo do footer */
+    margin-top: 40px;     /* espaço acima do footer */
+  }
+  
+  /* estilo do link */
+  footer a {
+    text-decoration: none; /* 👈 remove o sublinhado */
+    color: #222222;        /* cor do texto */
+    font-weight: bold;     /* deixa o texto em negrito */
+  }
+  
+  /* efeito quando passa o mouse */
+  footer a:hover {
+    color: #B57EDC;        /* muda a cor no hover */
+  }
+
+
+
+
+

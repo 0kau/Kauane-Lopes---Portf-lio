@@ -1,0 +1,80 @@
+body {
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    display: flex;              /* habilita o alinhamento */
+    justify-content: center;    /* centraliza o conteúdo horizontalmente */
+    align-items: center;        /* centraliza verticalmente (opcional) */
+    min-height: 100vh;          /* ocupa a altura toda da tela */
+    background: linear-gradient(to right, #B57EDC, #222222);
+    margin: 0;
+  }
+  
+  /* o “container” centralizado */
+  .container {
+    background: #f8f8f8;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: left; /* 👈 alinha o conteúdo interno à esquerda */
+  }
+
+
+
+header {
+    margin-bottom: 40px; 
+  }
+
+
+
+
+
+footer {
+    text-align: center;   /* 👈 centraliza o conteúdo do footer */
+    margin-top: 40px;     /* espaço acima do footer */
+  }
+  
+  /* estilo do link */
+  footer a {
+    text-decoration: none; /* 👈 remove o sublinhado */
+    color: #222222;        /* cor do texto */
+    font-weight: bold;     /* deixa o texto em negrito */
+  }
+  
+  /* efeito quando passa o mouse */
+  footer a:hover {
+    color: #B57EDC;        /* muda a cor no hover */
+  }
+
+ 
+ 
+  main section {
+    text-align: center;
+  }
+  
+  /* Reduz o tamanho da imagem */
+  main section img {
+    width: 40px;         /* 👈 ajuste o tamanho conforme quiser (ex: 50px, 100px...) */
+    height: 40px;        /* mantém a proporção correta */
+    display: block;      /* permite centralizar melhor */
+    margin: 0 auto 20px; /* centraliza horizontalmente e dá espaço abaixo */
+  }
+
+  main h3 {
+    text-decoration: none; /* 👈 remove o sublinhado */
+  }
+
+  main h3 {
+    color: #222222;        /* cor do texto */
+    font-weight: bold;     /* deixa o texto em negrito */
+  }
+  
+  /* efeito quando passa o mouse */
+  main h3:hover {
+    color: #B57EDC;        /* muda a cor no hover */
+  }
+  
